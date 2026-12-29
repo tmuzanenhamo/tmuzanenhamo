@@ -31,6 +31,19 @@ assert text == 'It has 15 dB gain. Also.' and pages == {'https://x/horn': 'Horn'
 assert model.tools == [0, 1], 'the third turn must have no search tool'
 assert '[2] Sonar' in model.seen[2][-1].content and '[1] Horn' in model.seen[2][-1].content
 
+# The model's own way of citing counts too.
+model = Model(look('sonar'), AIMessage('Both exist【1†L1-L4】【2†L1】 and more [1, 2].'))
+text, pages = ask.answer('x', Pages(), model)
+assert text == 'Both exist and more.' and len(pages) == 2, (text, pages)
+
+# Wherever the question was typed.
+def typed(title, box):
+    return ask.asked_in({'title': title, 'body': f'### Your question\n\n{box}'})
+assert typed('Ask: who is tawanda', 'who') == 'who is tawanda'
+assert typed('Ask: ', 'What about AWS?') == 'What about AWS?' and typed('Ask: AWS', 'What about AWS?') == 'What about AWS?'
+assert typed('Ask: my question', 'What about AWS?') == 'What about AWS?'
+assert typed('Ask: AWS', 'Which services?') == 'AWS\nWhich services?'
+
 # Many searches asked for at once are still held to the limit.
 many = AIMessage('', tool_calls=[{'name': 'search_pages', 'args': {'query': 'horn'}, 'id': str(i)} for i in range(5)])
 model = Model(many, AIMessage('Fine [1].'))

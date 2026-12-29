@@ -16,6 +16,8 @@ LONGEST_QUESTION = 400
 PER_DAY, PER_PERSON = 25, 3
 SEARCHES, PASSAGES, PIECE = 2, 5, 900
 FORM_HEADING = '### Your question'
+# [2], [1, 2], and the model's own habit of 【2†L1-L4】.
+CITED = re.compile(r'\s*[\[【](\d+(?:\s*,\s*\d+)*)(?:†[^\]】]*)?[\]】]')
 FOOTER = '<sub>Written by an AI agent that reads only public pages. It can be wrong.</sub>'
 
 PROJECTS = ['Pyramidal-Horn-Antenna', 'SonarImaging-Project', 'Algorithm-for-Slice-Handover-in-5G-Networks',
@@ -148,9 +150,9 @@ def answer(question, search, model):
     said = graph.compile().invoke({'messages': told}, {'recursion_limit': 10})['messages'][-1].text
     if not said.strip():
         raise RuntimeError('The model returned no words.')
-    cited = [int(n) for n in re.findall(r'\[(\d+)\]', said)]
+    cited = [int(n) for group in CITED.findall(said) for n in group.split(',')]
     pages = {search.docs[shown[n - 1]]['url']: search.docs[shown[n - 1]]['title'] for n in cited if 0 < n <= len(shown)}
-    return re.sub(r'\s*\[\d+\]', '', said).strip(), pages
+    return CITED.sub('', said).strip(), pages
 
 
 def harmless(text):
@@ -177,6 +179,15 @@ def ask(question):
 
 # --- GitHub -------------------------------------------------------------------
 
+def asked_in(issue):
+    """The question. People type it in the title, in the box, or half in each."""
+    title = re.sub(r'(?i)^\s*ask:?\s*(my question\s*$)?', '', issue['title']).strip()
+    box = (issue['body'] or '').partition(FORM_HEADING)[2].strip()
+    if title.lower() in box.lower():
+        return box
+    return title if box.lower() in title.lower() else f'{title}\n{box}'
+
+
 def spent(issues, author, today):
     """Why this question cannot be answered today, or None."""
     done = [i for i in issues if i['created_at'][:10] == today]
@@ -189,7 +200,7 @@ def spent(issues, author, today):
 def main():
     issue = json.load(open(os.environ['GITHUB_EVENT_PATH']))['issue']
     number, author = str(issue['number']), issue['user']['login']
-    question = (issue['body'] or '').partition(FORM_HEADING)[2].strip()
+    question = asked_in(issue)
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     past = json.loads(gh('api', f'repos/{REPO}/issues?labels={ANSWERED}&state=all&per_page=100'))
     failed = False
