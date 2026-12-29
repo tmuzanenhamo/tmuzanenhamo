@@ -16,14 +16,14 @@ I build agents that search before they answer, show where the answer came from, 
 
 ### Ask my agent
 
-<a href="https://github.com/tmuzanenhamo/tmuzanenhamo/issues/new?template=ask.yml">
+<a href="https://ask-tawanda.tawasdev.workers.dev">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/asked-light.svg">
-    <img src="assets/asked-dark.svg" width="100%" alt="Ask my AI agent a question about my work. It opens a GitHub issue, and the agent replies there">
+    <img src="assets/asked-dark.svg" width="100%" alt="Ask my AI agent a question about my work. It opens a chat page">
   </picture>
 </a>
 
-Ask it anything about my work. It searches my public pages and replies in the issue, usually within a couple of minutes.
+[Open the chat](https://ask-tawanda.tawasdev.workers.dev) and ask it anything about my work. It searches my public pages first and shows its sources. [How it is built](chat).
 
 ### What I work with
 

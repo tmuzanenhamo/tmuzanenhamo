@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ask-tawanda",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true, "traces": { "enabled": true } },
+  "assets": { "directory": "public" },
+  "ai": { "binding": "AI" },
+  "durable_objects": { "bindings": [{ "name": "LIMITS", "class_name": "Limits" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Limits"] }],
+  "env": {
+    // On this computer, with no Cloudflare account: no AI binding, so search is by words only.
+    "preview": {
+      "durable_objects": { "bindings": [{ "name": "LIMITS", "class_name": "Limits" }] }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask my agent | Tawanda Muzanenhamo</title>
+<meta name="description" content="Ask an AI agent about Tawanda Muzanenhamo's work. It searches public pages and shows its sources.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" type="module"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Ask my agent</h1>
+    <a href="https://github.com/tmuzanenhamo">Tawanda Muzanenhamo on GitHub</a>
+  </header>
+  <ol id="path" aria-hidden="true">
+    <li data-part="question">Ask</li>
+    <li data-part="agent">Agent</li>
+    <li data-part="search">Search</li>
+    <li data-part="meaning">Meaning</li>
+    <li data-part="words">Words</li>
+    <li data-part="merge">Merge</li>
+    <li data-part="answer">Answer</li>
+  </ol>
+  <section id="chat" role="log" aria-label="Chat" tabindex="0">
+    <div class="empty" id="empty">
+      <p>I'm an AI agent that knows Tawanda's public work. I search it before I answer, and show where each answer came from.</p>
+      <div id="ideas">
+        <button type="button">What has Tawanda built with AI?</button>
+        <button type="button">How did the horn antenna turn out?</button>
+        <button type="button">Which AWS services does Tawanda use?</button>
+      </div>
+    </div>
+  </section>
+  <p id="status" role="status"></p>
+  <form id="form">
+    <label for="question" class="hidden">Your question</label>
+    <textarea id="question" rows="1" maxlength="400" placeholder="Ask about Tawanda's work" required></textarea>
+    <button id="send">Ask</button>
+  </form>
+  <footer>Answers are written by AI and can be wrong. Questions are sent to Groq to be answered, so please don't share anything private.</footer>
+</main>
+</body>
+</html>

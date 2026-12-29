@@ -1,0 +1,112 @@
+[
+ {
+  "title": "Profile",
+  "url": "https://github.com/tmuzanenhamo",
+  "text": "I started with antennas and sonar. Now I build whole products: the screens, the APIs, the AI agents and the cloud they run on. I'm also doing a Master of Engineering Management at Stellenbosch University.\n### AI agents that look things up first\nI build agents that search before they answer, show where the answer came from, and only see what the person asking is allowed to see. I also cap what they can spend, and write automated tests that score their replies.\n### Ask my agent\nOpen the chat and ask it anything about my work. It searches my public pages first and shows its sources. How it is built.\n### What I work with"
+ },
+ {
+  "title": "Profile",
+  "url": "https://github.com/tmuzanenhamo",
+  "text": "| | |\n|---|---|\n| **AI** | Agents, RAG, evals, Claude, OpenAI, Gemini, LangChain, LangGraph, Agno, Mastra, pgvector |\n| **Cloud** | AWS: Lambda, ECS, Fargate, EC2, RDS, S3, SQS, SNS, DynamoDB, Step Functions, API Gateway, CloudFront, WAF |\n| **Infrastructure** | Terraform, AWS CDK, Docker, GitHub Actions, Caddy, Nginx |\n| **Back end** | Node.js, Python (Django, FastAPI, Flask), PHP (Laravel, Filament), GraphQL, Celery |\n| **Front end** | TypeScript, React, Next.js, Redux, Tailwind CSS |\n| **Data** | PostgreSQL, MySQL, Redis, Elasticsearch |\n| **Engineering** | Embedded systems, C++, Julia, Matlab, antennas, sonar, network modelling |\n### What I'm building\n**Tendao** runs a school's whole day: registers, marks, report cards, fees and boarding. Teachers can take the register and enter marks with no internet, and it sends itself later."
+ },
+ {
+  "title": "Profile",
+  "url": "https://github.com/tmuzanenhamo",
+  "text": "**SnapSale** lets a shop sell on WhatsApp. An AI agent answers customers, shows products and takes the order.\n### Where it started\n| | |\n|---|---|\n| **Horn antenna** | Designed, simulated and made one: 15 dB gain at 8.25 GHz. It's the part at the top right of the board |\n| **Sonar** | Finds the direction of an object in 2D from its echoes, on a Teensy board |\n| **5G handover** | Decides which network slice takes over a call as somebody moves |\n### Still running\n### On in the background\nHave something to build? Email me at tmuzanenhamo14@gmail.com."
+ },
+ {
+  "title": "Public repositories",
+  "url": "https://github.com/tmuzanenhamo?tab=repositories",
+  "text": "Algorithm-for-Slice-Handover-in-5G-Networks (Python): An Algorithm for making handoff decisions in a sliced 5G network\nCitic-Prepid-Tech-Challenge (Python): Challenge To Create a Message Board \nCovid-19-Tracker (JavaScript): Know the stats https://tmuzanenhamo.github.io/Covid-19-Tracker/\nCSC2002S-Assembly (Assembly): no description\nCSC2002S-CONCURRENT-PROGRAMMING (Java): no description\nCSC2002S-Parallel-Programming (Java): The main task of this assignment was to take weather simulation data and perform an analysis to determine prevailing wind direction and the type of clouds that might result.\nCyclic-Redundancy-Check (Python): no description\nDeleting-Dupilcate-Files (Python): This is a small python script you can use to delete duplicate files on your Computer based on the calculated md5checksum."
+ },
+ {
+  "title": "Public repositories",
+  "url": "https://github.com/tmuzanenhamo?tab=repositories",
+  "text": "Dinning-Philosophers (Java): The Dining Philosophers problem is one of the classic problems used to describe synchronization issues in a multi-threaded environment and illustrate techniques for solving them. Dijkstra first formulated this problem and presented it regarding computers accessing tape drive peripherals.\nDjango-Weather-App (Python): The weather app integrates the Open Weather 5 Day/3 Hour Forecast API and plot bar charts of max, min, average and median for Temperature and Humidity\nEEE3096S-Mini-Project-A (Python): Twiddle Lock\nexploring-flask-jinja (HTML): no description\nexpress-newsletter (HTML): A minimalist express newsletter application, created whilst learning express and mailchimp integration\nFace-Recognition-System (Python): This is a Facial recognition system program created with python 3\nfashion-touchee (JavaScript): no description"
+ },
+ {
+  "title": "Public repositories",
+  "url": "https://github.com/tmuzanenhamo?tab=repositories",
+  "text": "Hangar49_Task (Python): This repo contains the application for the hangar49 Tech Task. The front end was built with React and The backend was built with Flask using a Postgres Database \nHangman (Java): In this project i tried to recreate the Hangman game using Java GUIs\nJoint-Call-Admission-Control (Java): This project focuses on one of the radio resource management algorithms namely joint call admission control (JCAC) algorith\nKilojoule-Counter-Android-Application (Java): My first attempt at creating an Android Application\nLaravel-Blog (PHP): no description\nlaravel-graphql (PHP): no description\nleetcode-solutions-in-Python (Python): This repo contains solutions to some leetcode problems\nMachine-Learning-Algorithms (Python): This Repository contains some machine learning algorithms from the Machine Learning A-Z hands on course on udemy\nMedian-Filter (C): no description"
+ },
+ {
+  "title": "Public repositories",
+  "url": "https://github.com/tmuzanenhamo?tab=repositories",
+  "text": "monsters-rolodex (JavaScript): Single page application created with React\nmy-blog (PHP): My first attempt at building an application with laravel\nmywebsite (JavaScript): My personal website - built with React, React-Router, Express, and Webpack\nopen-brewery-task (PHP): no description\npassword-generator (TypeScript): no description\nPyramidal-Horn-Antenna (Python): This Repositiory Contains The Files for the Design, Simulation and Fabrication of a Pyramidal Horn Antenna with a gain of 15dB operating at a frequency of 8.25GHz\nreact-df-test (JavaScript): no description\nreact-select-demo (TypeScript): The purpose of this repo is to demonstrate how to make a react select with typescript\nSDN-Controller (Shell): no description\nSea-Sound-Data-Caster (MATLAB): This Project involves hidding messages in an audio."
+ },
+ {
+  "title": "Public repositories",
+  "url": "https://github.com/tmuzanenhamo?tab=repositories",
+  "text": "SonarImaging-Project (Jupyter Notebook): This project invoves the implementation of a 2D Direction finding Sonar\nspring-boot-crud-app (Java): This repo contains a Spring Boot CRUD application - Built whilst trying to learn the basics of Spring Boot\nSudoku-Solver-GUI (Python): This is a Sudoku solver graphical user interface made with Python\ntendao-landing (TypeScript): a landing page for tendao\nterraform-example (HCL): no description\ntmuzanenhamo (Python): no description\nWebsite-Blocker (Python): This python script can be used to block certain websites which can be distracting when you want to work\nWho-s-in-the-House (Python): This is a small python program running on raspberrypi model 3B which checks who is in the house by scanning the Bluetooth devices"
+ },
+ {
+  "title": "Pyramidal-Horn-Antenna",
+  "url": "https://github.com/tmuzanenhamo/Pyramidal-Horn-Antenna",
+  "text": "# Pyramidal-Horn-Antenna\nThis Repositiory Contains The Files for the Design, Simulation and Fabrication of a Pyramidal Horn Antenna with a gain of 15dB operating at a frequency of 8.25GHz"
+ },
+ {
+  "title": "SonarImaging-Project",
+  "url": "https://github.com/tmuzanenhamo/SonarImaging-Project",
+  "text": "# SonarImaging-Project\nThis project invoves the implementation of a 2D Direction finding Sonar"
+ },
+ {
+  "title": "Algorithm-for-Slice-Handover-in-5G-Networks",
+  "url": "https://github.com/tmuzanenhamo/Algorithm-for-Slice-Handover-in-5G-Networks",
+  "text": "# Final Year Project\nBsc (Eng) Electrical and Computer Engineering, University of Cape Town `Passed with a Distinction`\n## Project Title \nDesign of An Algorithm for 5G Sliced Networks\n## What's Here\nThis repo contains all the Python code used in this project, the results obtained from the simulations and graphs, the project report, and the project poster.\n## Abstract"
+ },
+ {
+  "title": "Algorithm-for-Slice-Handover-in-5G-Networks",
+  "url": "https://github.com/tmuzanenhamo/Algorithm-for-Slice-Handover-in-5G-Networks",
+  "text": "5G wireless networks are envisioned to meet the rising demand for network services from users. User devices have evolved and demand different services from the network. The user demands can be categorized based on latency, reliability and bandwidth required. In order to meet the diverse requirements of users in a cost-effective manner whilst ensuring network resources are efficiently allocated to users, 5G networks are expected to utilise technologies like Software Defined Networks (SDN), Network Function Virtualization (NFV) and Network Slicing.\nWith the introduction of diverse 5G application scenarios, new mobility management schemes must be implemented in Sliced 5G networks in order to guarantee seamless handover between network slices. Mobility management allows users to move from one coverage area to another without losing network connection. 5G networks follow the heterogenous net"
+ },
+ {
+  "title": "Joint-Call-Admission-Control",
+  "url": "https://github.com/tmuzanenhamo/Joint-Call-Admission-Control",
+  "text": "# Joint-Call-Admission-Control\nThis project focuses on one of the radio resource management algorithms namely joint call admission control (JCAC) algorithm"
+ },
+ {
+  "title": "EEE3096S-Mini-Project-A",
+  "url": "https://github.com/tmuzanenhamo/EEE3096S-Mini-Project-A",
+  "text": "# EEE3096S-Mini-Project-A\nTwiddle Lock\nIn brief this is an electronic form of the classic ‘dial combination safe’ (or DCS as they call it in the trade) combinational lock mechanism. This project used a Raspberry-based application that will listen to a button that will indicate you are about to put in a ‘dialed code’, and this dialed code will be sensed by an ADC (MCP3008 chip) connected to a POT(Potentiometer) that is attached to the dial, or in our case just a knob that represents the ‘twiddle knob"
+ },
+ {
+  "title": "Django-Weather-App",
+  "url": "https://github.com/tmuzanenhamo/Django-Weather-App",
+  "text": "# Django-Weather-App\nThe weather app integrates the Open Weather 5 Day/3 Hour Forecast API and plot bar charts of max, min, average and median for Temperature and Humidity\n# Install Requirements\nTo install and setup local dev environment setup virtualenv using python 3.7\n```bash\nvirtualenv venv -p python3.7\n```\nNow activate venv:\n```bash\nsource venv/bin/activate\n```\nFinally install pip packages:\n```bash\npip install -r requirements.txt .\n```\n# Run application\nTo run the application locally you can simply run `python manage.py runserver` inside virtualenv after installing requirements"
+ },
+ {
+  "title": "Covid-19-Tracker",
+  "url": "https://github.com/tmuzanenhamo/Covid-19-Tracker",
+  "text": "# Convid-19-Tracker App"
+ },
+ {
+  "title": "Face-Recognition-System",
+  "url": "https://github.com/tmuzanenhamo/Face-Recognition-System",
+  "text": "# Face-Recognition-System\nHow to run\nCreate a directory with faceRecognition.py, and two images with names of your choice\nrename the names of recognised images as commeneted between line 9 and 25\nthen run python faceRecognition.py in your terminal\nThis program was tested on Windows and Linux(ubuntu)"
+ },
+ {
+  "title": "Who-s-in-the-House",
+  "url": "https://github.com/tmuzanenhamo/Who-s-in-the-House",
+  "text": "# Who-s-in-the-House\nThis is a small python program running on raspberrypi model 3B which checks who is in the house by scanning the Bluetooth devices"
+ },
+ {
+  "title": "terraform-example",
+  "url": "https://github.com/tmuzanenhamo/terraform-example",
+  "text": "# terraform-example\nThis repo shows how you can automate infrastructure deployment using terraform on the Google Cloud Platform\n## How to run\nEnsure that you are on the google cloud platform Cloud Shell or similar environment\n```\nterraform init\n```\nRewrite the config files to a canonical format\n```\nterraform fmt\n```\nInitialize Terraform\n```\nterraform init\n```\nCreate Execution Plan\n```\nterraform plan\n```\nApply the desired changes\n```\nterraform apply\n```"
+ },
+ {
+  "title": "laravel-graphql",
+  "url": "https://github.com/tmuzanenhamo/laravel-graphql",
+  "text": "## About Laravel\nLaravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:\n- Simple, fast routing engine.\n- Powerful dependency injection container.\n- Multiple back-ends for session and cache storage.\n- Expressive, intuitive database ORM.\n- Database agnostic schema migrations.\n- Robust background job processing.\n- Real-time event broadcasting.\nLaravel is accessible, powerful, and provides tools required for large, robust applications.\n## Learning Laravel\nLaravel has the most extensive and thorough documentation and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework."
+ },
+ {
+  "title": "laravel-graphql",
+  "url": "https://github.com/tmuzanenhamo/laravel-graphql",
+  "text": "If you don't feel like reading, Laracasts can help. Laracasts contains over 1500 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.\n## Laravel Sponsors\nWe would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel Patreon page.\n### Premium Partners\n- **Vehikl**\n- **Tighten Co.**\n- **Kirschbaum Development Group**\n- **64 Robots**\n- **Cubet Techno Labs**\n- **Cyber-Duck**\n- **Many**\n- **Webdock, Fast VPS Hosting**\n- **DevSquad**\n- **Curotec**\n- **OP.GG**\n## Contributing\nThank you for considering contributing to the Laravel framework! The contribution guide can be found in the Laravel documentation.\n## Code of Conduct"
+ },
+ {
+  "title": "laravel-graphql",
+  "url": "https://github.com/tmuzanenhamo/laravel-graphql",
+  "text": "In order to ensure that the Laravel community is welcoming to all, please review and abide by the Code of Conduct.\n## Security Vulnerabilities\nIf you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via taylor@laravel.com. All security vulnerabilities will be promptly addressed.\n## License\nThe Laravel framework is open-sourced software licensed under the MIT license."
+ }
+]

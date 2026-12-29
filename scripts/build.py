@@ -207,7 +207,7 @@ def agent(c):
 
 
 def asked(c, last):
-    """The question panel. Its words may be a stranger's, so they are escaped."""
+    """The panel that opens the chat."""
     def lines(words, most):
         got = textwrap.wrap(' '.join(words.split()), 76) or ['']
         return got if len(got) <= most else got[:most - 1] + [got[most - 1][:73].rstrip() + '...']
@@ -221,7 +221,7 @@ def asked(c, last):
             y, n = y + 27, n + 1
         y += 10
     out.append(f'<rect x="66" y="{y - 22}" width="11" height="20" fill="{c["led"]}" class="blink"/>')
-    label = html.escape(f"Ask my agent. Latest question: {last['question']} Answer: {last['answer']}", quote=True)
+    label = html.escape(f"Ask my agent. For example: {last['question']} Answer: {last['answer']}", quote=True)
     return page(900, y + 22, c, label, '\n'.join(out))
 
 
