@@ -1,34 +1,38 @@
-<h1 align="center">Hi 👋, I'm Tawanda Muzanenhamo</h1>
-<h3 align="center">Electrical and Computer Engineer turned Fullstack Software Engineer and Cloud Computing Enthusiast</h3>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg">
+  <img src="assets/board-dark.svg" width="100%" alt="A circuit board spelling Tawanda Muzanenhamo in copper, feeding chips for TypeScript, PostgreSQL, AWS, Python and PHP, with two outputs: Tendao and SnapSale">
+</picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tmuzanenhamo&label=Profile%20views&color=0e75b6&style=flat" alt="tmuzanenhamo" /> </p>
+I studied electrical and computer engineering at the University of Cape Town, where I built antennas and sonar. Now I build software from the database to the cloud it runs on. I'm a senior software engineer at B Online, and I make my own products in Cape Town for Zimbabwe and South Africa.
 
----
+### What I'm building
 
-### 🎧 Currently Listening To
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=d1bnxv1zlhm0neqxsq9a3i58d&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false)](https://github.com/kittinan/spotify-github-profile)
+**[Tendao](https://www.tendao.co.zw)** runs a school's whole day: registers, marks, report cards, fees and boarding, from ECD to Upper 6. Teachers can take the register and enter marks with no internet, and it sends itself later. The database itself keeps every school's records apart.<br>`Next.js` `TypeScript` `PostgreSQL` `AWS CDK` `Claude`
 
----
+**SnapSale** lets a shop sell on WhatsApp. An AI agent answers customers, shows products and takes the order.<br>`Django` `Celery` `Redis` `PostgreSQL` `Docker`
 
-### 📊 GitHub Stats
-| Contribution Stats  | Most Used Languages |
-| ------------- | ------------- |
-| [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=tmuzanenhamo&show_icons=true&count_private=true&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)  | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tmuzanenhamo&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+### In the cloud
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/cloud-light.svg">
+  <img src="assets/cloud-dark.svg" width="100%" alt="Tendao on AWS: an EC2 Graviton server running Docker, a private RDS PostgreSQL database, files served from S3 by CloudFront with signed links, and deploys from GitHub Actions through OIDC, ECR and SSM">
+</picture>
 
-### 🛠️ Languages and Tools
-<p align="left"> 
-  <a href="https://www.arduino.cc/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/></a>
-  <a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
-  <a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
-  <a href="https://www.djangoproject.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-  <a href="https://cloud.google.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://laravel.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
-  <a href="https://redis.io" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/></a>
-  <a href="https://www.nginx.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/></a>
-</p>
+At work I moved an e-commerce platform from WordPress on its own servers to Next.js and Laravel on AWS, with Fargate, RDS, S3 and CloudFront. I also built its product search on Elasticsearch, and an AI assistant that answers customers on WhatsApp, Instagram and Facebook.
+
+### Where it started
+
+| | |
+|---|---|
+| **[Horn antenna](https://github.com/tmuzanenhamo/Pyramidal-Horn-Antenna)** | Designed, simulated and made one: 15 dB gain at 8.25 GHz. It's the part at the top right of the board |
+| **[Sonar](https://github.com/tmuzanenhamo/SonarImaging-Project)** | Finds the direction of an object in 2D from its echoes, on a Teensy board |
+| **[5G handover](https://github.com/tmuzanenhamo/Algorithm-for-Slice-Handover-in-5G-Networks)** | Decides which network slice takes over a call as somebody moves |
+
+### Still running
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/scope-light.svg">
+  <img src="assets/scope-dark.svg" width="100%" alt="An oscilloscope trace of my weekly GitHub activity over the last 12 months">
+</picture>
+
+Have something to build? Email me at [tmuzanenhamo14@gmail.com](mailto:tmuzanenhamo14@gmail.com).

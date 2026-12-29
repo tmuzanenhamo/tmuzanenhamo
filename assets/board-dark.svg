@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="A circuit board. A horn antenna feeds copper tracks that spell Tawanda Muzanenhamo, then chips for TypeScript, PostgreSQL, AWS, Python and PHP, then two outputs: Tendao and SnapSale." font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<style>
+.ink{fill:#EEF4FC}.soft{fill:#A3BCDD}.gold{fill:#5CC4FF}
+.cu,.on,.pulse{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.cu{stroke:#1B3E70}
+.on{stroke:#5CC4FF;stroke-dasharray:1 1;animation:draw .7s linear both}
+.pulse{stroke:#FFFFFF;stroke-dasharray:.03 1.2;opacity:0;animation:run 4s linear infinite}
+.up{animation:up .5s ease-out both}
+.blink{animation:blink 2.4s steps(1) infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes run{0%{stroke-dashoffset:.03;opacity:1}60%{stroke-dashoffset:-1;opacity:1}61%,100%{stroke-dashoffset:-1;opacity:0}}
+@keyframes up{from{opacity:.12}to{opacity:1}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.wave{animation:wave 1.8s ease-in-out infinite}@keyframes wave{0%,100%{opacity:.25}40%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1.5" y="1.5" width="897" height="617" rx="20" fill="#0A2144" stroke="#1F4C8A" stroke-width="3"/>
+<circle cx="28" cy="28" r="10" fill="#0D1117" stroke="#E3B457" stroke-width="4"/>
+<circle cx="872" cy="28" r="10" fill="#0D1117" stroke="#E3B457" stroke-width="4"/>
+<circle cx="28" cy="592" r="10" fill="#0D1117" stroke="#E3B457" stroke-width="4"/>
+<circle cx="872" cy="592" r="10" fill="#0D1117" stroke="#E3B457" stroke-width="4"/>
+<text x="842" y="66" font-size="15" class="soft" text-anchor="end" font-weight="400" >ANT1  horn, 8.25 GHz</text>
+<path class="wave" style="animation-delay:0.6s" fill="none" stroke="#5CC4FF" stroke-width="3" stroke-linecap="round" d="M650 101.2q-11.7 20.8 0 41.6"/>
+<path class="wave" style="animation-delay:0.3s" fill="none" stroke="#5CC4FF" stroke-width="3" stroke-linecap="round" d="M628 83.6q-21.6 38.4 0 76.8"/>
+<path class="wave" style="animation-delay:0.0s" fill="none" stroke="#5CC4FF" stroke-width="3" stroke-linecap="round" d="M606 66q-31.5 56 0 112"/>
+<path d="M672 86L760 110H806V134H760L672 158Z" fill="#071326" stroke="#5CC4FF" stroke-width="3" stroke-linejoin="round"/>
+<path d="M806 122L846 122L862 138L862 316L850 328L60 328" class="cu" stroke-width="4"/><path d="M806 122L846 122L862 138L862 316L850 328L60 328" class="on" pathLength="1" stroke-width="4" style="animation-delay:0.5s;animation-duration:1.5s"/><path d="M806 122L846 122L862 138L862 316L850 328L60 328" class="pulse" pathLength="1" stroke-width="5" style="animation-delay:3s;animation-duration:5s"/>
+<path d="M60 92L108 92" class="cu" stroke-width="9"/><path d="M60 92L108 92" class="on" pathLength="1" stroke-width="9" style="animation-delay:0.9s;animation-duration:0.45s"/>
+<path d="M84 92L84 164" class="cu" stroke-width="9"/><path d="M84 92L84 164" class="on" pathLength="1" stroke-width="9" style="animation-delay:0.9s;animation-duration:0.45s"/>
+<path d="M130 164L130 110L148 92L160 92L178 110L178 164" class="cu" stroke-width="9"/><path d="M130 164L130 110L148 92L160 92L178 110L178 164" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.01s;animation-duration:0.45s"/>
+<path d="M130 136.4L178 136.4" class="cu" stroke-width="9"/><path d="M130 136.4L178 136.4" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.01s;animation-duration:0.45s"/>
+<path d="M200 92L200 164L224 140L248 164L248 92" class="cu" stroke-width="9"/><path d="M200 92L200 164L224 140L248 164L248 92" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.12s;animation-duration:0.45s"/>
+<path d="M270 164L270 110L288 92L300 92L318 110L318 164" class="cu" stroke-width="9"/><path d="M270 164L270 110L288 92L300 92L318 110L318 164" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.23s;animation-duration:0.45s"/>
+<path d="M270 136.4L318 136.4" class="cu" stroke-width="9"/><path d="M270 136.4L318 136.4" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.23s;animation-duration:0.45s"/>
+<path d="M340 164L340 92" class="cu" stroke-width="9"/><path d="M340 164L340 92" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.34s;animation-duration:0.45s"/>
+<path d="M340 104L388 152" class="cu" stroke-width="9"/><path d="M340 104L388 152" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.34s;animation-duration:0.45s"/>
+<path d="M388 92L388 164" class="cu" stroke-width="9"/><path d="M388 92L388 164" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.34s;animation-duration:0.45s"/>
+<path d="M410 92L440 92L458 110L458 146L440 164L410 164L410 92" class="cu" stroke-width="9"/><path d="M410 92L440 92L458 110L458 146L440 164L410 164L410 92" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.45s;animation-duration:0.45s"/>
+<path d="M480 164L480 110L498 92L510 92L528 110L528 164" class="cu" stroke-width="9"/><path d="M480 164L480 110L498 92L510 92L528 110L528 164" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.56s;animation-duration:0.45s"/>
+<path d="M480 136.4L528 136.4" class="cu" stroke-width="9"/><path d="M480 136.4L528 136.4" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.56s;animation-duration:0.45s"/>
+<path d="M60 264L60 192L84 216L108 192L108 264" class="cu" stroke-width="9"/><path d="M60 264L60 192L84 216L108 192L108 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.67s;animation-duration:0.45s"/>
+<path d="M130 192L130 246L148 264L160 264L178 246L178 192" class="cu" stroke-width="9"/><path d="M130 192L130 246L148 264L160 264L178 246L178 192" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.78s;animation-duration:0.45s"/>
+<path d="M200 192L248 192L248 204L200 252L200 264L248 264" class="cu" stroke-width="9"/><path d="M200 192L248 192L248 204L200 252L200 264L248 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:1.89s;animation-duration:0.45s"/>
+<path d="M270 264L270 210L288 192L300 192L318 210L318 264" class="cu" stroke-width="9"/><path d="M270 264L270 210L288 192L300 192L318 210L318 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.0s;animation-duration:0.45s"/>
+<path d="M270 236.4L318 236.4" class="cu" stroke-width="9"/><path d="M270 236.4L318 236.4" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.0s;animation-duration:0.45s"/>
+<path d="M340 264L340 192" class="cu" stroke-width="9"/><path d="M340 264L340 192" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.11s;animation-duration:0.45s"/>
+<path d="M340 204L388 252" class="cu" stroke-width="9"/><path d="M340 204L388 252" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.11s;animation-duration:0.45s"/>
+<path d="M388 192L388 264" class="cu" stroke-width="9"/><path d="M388 192L388 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.11s;animation-duration:0.45s"/>
+<path d="M458 192L410 192L410 264L458 264" class="cu" stroke-width="9"/><path d="M458 192L410 192L410 264L458 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.22s;animation-duration:0.45s"/>
+<path d="M410 228L446 228" class="cu" stroke-width="9"/><path d="M410 228L446 228" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.22s;animation-duration:0.45s"/>
+<path d="M480 264L480 192" class="cu" stroke-width="9"/><path d="M480 264L480 192" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.33s;animation-duration:0.45s"/>
+<path d="M480 204L528 252" class="cu" stroke-width="9"/><path d="M480 204L528 252" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.33s;animation-duration:0.45s"/>
+<path d="M528 192L528 264" class="cu" stroke-width="9"/><path d="M528 192L528 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.33s;animation-duration:0.45s"/>
+<path d="M550 192L550 264" class="cu" stroke-width="9"/><path d="M550 192L550 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.44s;animation-duration:0.45s"/>
+<path d="M598 192L598 264" class="cu" stroke-width="9"/><path d="M598 192L598 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.44s;animation-duration:0.45s"/>
+<path d="M550 228L598 228" class="cu" stroke-width="9"/><path d="M550 228L598 228" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.44s;animation-duration:0.45s"/>
+<path d="M620 264L620 210L638 192L650 192L668 210L668 264" class="cu" stroke-width="9"/><path d="M620 264L620 210L638 192L650 192L668 210L668 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.55s;animation-duration:0.45s"/>
+<path d="M620 236.4L668 236.4" class="cu" stroke-width="9"/><path d="M620 236.4L668 236.4" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.55s;animation-duration:0.45s"/>
+<path d="M690 264L690 192L714 216L738 192L738 264" class="cu" stroke-width="9"/><path d="M690 264L690 192L714 216L738 192L738 264" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.66s;animation-duration:0.45s"/>
+<path d="M778 192L790 192L808 210L808 246L790 264L778 264L760 246L760 210L778 192" class="cu" stroke-width="9"/><path d="M778 192L790 192L808 210L808 246L790 264L778 264L760 246L760 210L778 192" class="on" pathLength="1" stroke-width="9" style="animation-delay:2.77s;animation-duration:0.45s"/>
+<text x="60" y="302" font-size="20" class="ink" text-anchor="start" font-weight="400" >Electrical engineer turned software and cloud engineer</text>
+<path d="M107 328L107 358" class="cu" stroke-width="4"/><path d="M107 328L107 358" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.3s;animation-duration:0.2s"/>
+<path d="M67 351v6M67 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M87 351v6M87 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M107 351v6M107 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M127 351v6M127 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M147 351v6M147 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<g class="up" style="animation-delay:2.5s"><rect x="48" y="358" width="118" height="88" rx="5" fill="#071326" stroke="#2B4F80" stroke-width="2"/><circle cx="61" cy="371" r="4" fill="#7DE3FF" class="blink" style="animation-delay:0s"/>
+<text x="107.0" y="402" font-size="17" class="ink" text-anchor="middle" font-weight="700" >TypeScript</text>
+<text x="107.0" y="425" font-size="13" class="soft" text-anchor="middle" font-weight="400" >React, Next.js</text>
+</g>
+<path d="M241 328L241 358" class="cu" stroke-width="4"/><path d="M241 328L241 358" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.15s;animation-duration:0.2s"/>
+<path d="M201 351v6M201 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M221 351v6M221 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M241 351v6M241 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M261 351v6M261 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M281 351v6M281 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<g class="up" style="animation-delay:2.35s"><rect x="182" y="358" width="118" height="88" rx="5" fill="#071326" stroke="#2B4F80" stroke-width="2"/><circle cx="195" cy="371" r="4" fill="#7DE3FF" class="blink" style="animation-delay:0.37s"/>
+<text x="241.0" y="402" font-size="17" class="ink" text-anchor="middle" font-weight="700" >PostgreSQL</text>
+<text x="241.0" y="425" font-size="13" class="soft" text-anchor="middle" font-weight="400" >Redis</text>
+</g>
+<path d="M450 328L450 358" class="cu" stroke-width="4"/><path d="M450 328L450 358" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.0s;animation-duration:0.2s"/>
+<path d="M330 351v6M330 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M350 351v6M350 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M370 351v6M370 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M390 351v6M390 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M410 351v6M410 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M430 351v6M430 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M450 351v6M450 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M470 351v6M470 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M490 351v6M490 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M510 351v6M510 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M530 351v6M530 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M550 351v6M550 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M570 351v6M570 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<g class="up" style="animation-delay:2.2s"><rect x="316" y="358" width="268" height="88" rx="5" fill="#071326" stroke="#2B4F80" stroke-width="2"/><circle cx="329" cy="371" r="4" fill="#7DE3FF" class="blink" style="animation-delay:0.74s"/>
+<text x="450.0" y="392" font-size="26" class="gold" text-anchor="middle" font-weight="700" >AWS</text>
+<text x="450.0" y="415" font-size="16" class="ink" text-anchor="middle" font-weight="400" >Fargate  EC2  RDS  S3</text>
+<text x="450.0" y="435" font-size="16" class="ink" text-anchor="middle" font-weight="400" >CloudFront  Lambda  CDK</text>
+</g>
+<path d="M659 328L659 358" class="cu" stroke-width="4"/><path d="M659 328L659 358" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.15s;animation-duration:0.2s"/>
+<path d="M619 351v6M619 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M639 351v6M639 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M659 351v6M659 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M679 351v6M679 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M699 351v6M699 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<g class="up" style="animation-delay:2.35s"><rect x="600" y="358" width="118" height="88" rx="5" fill="#071326" stroke="#2B4F80" stroke-width="2"/><circle cx="613" cy="371" r="4" fill="#7DE3FF" class="blink" style="animation-delay:1.11s"/>
+<text x="659.0" y="402" font-size="17" class="ink" text-anchor="middle" font-weight="700" >Python</text>
+<text x="659.0" y="425" font-size="13" class="soft" text-anchor="middle" font-weight="400" >Django, AI</text>
+</g>
+<path d="M793 328L793 358" class="cu" stroke-width="4"/><path d="M793 328L793 358" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.3s;animation-duration:0.2s"/>
+<path d="M753 351v6M753 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M773 351v6M773 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M793 351v6M793 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M813 351v6M813 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<path d="M833 351v6M833 447v6" stroke="#B4C2D6" stroke-width="6"/>
+<g class="up" style="animation-delay:2.5s"><rect x="734" y="358" width="118" height="88" rx="5" fill="#071326" stroke="#2B4F80" stroke-width="2"/><circle cx="747" cy="371" r="4" fill="#7DE3FF" class="blink" style="animation-delay:1.48s"/>
+<text x="793.0" y="402" font-size="17" class="ink" text-anchor="middle" font-weight="700" >PHP</text>
+<text x="793.0" y="425" font-size="13" class="soft" text-anchor="middle" font-weight="400" >Laravel</text>
+</g>
+<path d="M107 453L107 468L147 508" class="cu" stroke-width="4"/><path d="M107 453L107 468L147 508" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.7s;animation-duration:0.4s"/><path d="M107 453L107 468L147 508" class="pulse" pathLength="1" stroke-width="5" style="animation-delay:5.2s;animation-duration:3.6s"/>
+<path d="M241 453L241 508" class="cu" stroke-width="4"/><path d="M241 453L241 508" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.7s;animation-duration:0.4s"/><path d="M241 453L241 508" class="pulse" pathLength="1" stroke-width="5" style="animation-delay:5.8s;animation-duration:3.6s"/>
+<path d="M450 453L450 468L410 508" class="cu" stroke-width="4"/><path d="M450 453L450 468L410 508" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.7s;animation-duration:0.4s"/><path d="M450 453L450 468L410 508" class="pulse" pathLength="1" stroke-width="5" style="animation-delay:6.4s;animation-duration:3.6s"/>
+<path d="M659 453L659 508" class="cu" stroke-width="4"/><path d="M659 453L659 508" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.7s;animation-duration:0.4s"/><path d="M659 453L659 508" class="pulse" pathLength="1" stroke-width="5" style="animation-delay:7s;animation-duration:3.6s"/>
+<path d="M793 453L793 468L753 508" class="cu" stroke-width="4"/><path d="M793 453L793 468L753 508" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.7s;animation-duration:0.4s"/><path d="M793 453L793 468L753 508" class="pulse" pathLength="1" stroke-width="5" style="animation-delay:7.6s;animation-duration:3.6s"/>
+<g class="up" style="animation-delay:3.1s"><rect x="60" y="508" width="380" height="62" rx="6" fill="#071326" stroke="#5CC4FF" stroke-width="2.5"/><text x="250" y="535" font-size="20" class="gold" text-anchor="middle" font-weight="700" >TENDAO</text><text x="250" y="558" font-size="15" class="ink" text-anchor="middle" font-weight="400" >runs whole schools</text></g>
+<rect x="78" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="100" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="122" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="144" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="166" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="188" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="210" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="232" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="254" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="276" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="298" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="320" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="342" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="364" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="386" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="408" y="584" width="14" height="33" fill="#E3B457"/>
+<g class="up" style="animation-delay:3.3s"><rect x="460" y="508" width="380" height="62" rx="6" fill="#071326" stroke="#5CC4FF" stroke-width="2.5"/><text x="650" y="535" font-size="20" class="gold" text-anchor="middle" font-weight="700" >SNAPSALE</text><text x="650" y="558" font-size="15" class="ink" text-anchor="middle" font-weight="400" >sells on WhatsApp</text></g>
+<rect x="478" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="500" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="522" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="544" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="566" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="588" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="610" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="632" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="654" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="676" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="698" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="720" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="742" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="764" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="786" y="584" width="14" height="33" fill="#E3B457"/>
+<rect x="808" y="584" width="14" height="33" fill="#E3B457"/>
+</svg>
