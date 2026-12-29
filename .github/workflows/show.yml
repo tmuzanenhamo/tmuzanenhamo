@@ -1,0 +1,28 @@
+name: Show an answer on the profile
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency: profile-pictures
+
+jobs:
+  show:
+    if: github.event.label.name == 'show' && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 agent/show.py && python3 scripts/build.py --keep
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Show the latest question."
+          git push

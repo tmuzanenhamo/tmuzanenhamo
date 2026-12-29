@@ -1,0 +1,14 @@
+name: Ask my agent
+description: Ask an AI agent about my work. It searches my public pages and replies here, usually in a minute or two.
+title: 'Ask: '
+body:
+  - type: markdown
+    attributes:
+      value: Your question and the reply will be public. Please don't include anything private.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      placeholder: What has Tawanda built with AWS?
+    validations:
+      required: true

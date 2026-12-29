@@ -8,6 +8,8 @@ on:
 permissions:
   contents: write
 
+concurrency: profile-pictures
+
 jobs:
   draw:
     runs-on: ubuntu-latest

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 209" role="img" aria-label="Ask my agent. Latest question: What has Tawanda built with AWS? Answer: Press this panel and ask me something. I search the public pages first, then reply with my sources." font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<style>
+.ink{fill:#12305A}.soft{fill:#43648C}.gold{fill:#1F4E8C}
+.cu,.on,.pulse{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.cu{stroke:#C2D5E8}
+.on{stroke:#1F4E8C;stroke-dasharray:1 1;animation:draw .7s linear both}
+.pulse{stroke:#E4572E;stroke-dasharray:.03 1.2;opacity:0;animation:run 4s linear infinite}
+.up{animation:up .5s ease-out both}
+.blink{animation:blink 2.4s steps(1) infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes run{0%{stroke-dashoffset:.03;opacity:1}60%{stroke-dashoffset:-1;opacity:1}61%,100%{stroke-dashoffset:-1;opacity:0}}
+@keyframes up{from{opacity:.12}to{opacity:1}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1.5" y="1.5" width="897" height="206" rx="20" fill="#EAF1F8" stroke="#8FB0D3" stroke-width="3"/>
+<text x="40" y="44" font-size="20" class="gold" text-anchor="start" font-weight="700" >ASK MY AGENT</text>
+<text x="860" y="44" font-size="16" class="soft" text-anchor="end" font-weight="400" >press to ask your own</text>
+<g class="up" style="animation-delay:0.3s"><text x="40" y="86" font-size="17" class="gold" text-anchor="start" font-weight="700" >&gt;</text><text x="66" y="86" font-size="17" class="ink" text-anchor="start" font-weight="400" >What has Tawanda built with AWS?</text></g>
+<g class="up" style="animation-delay:0.65s"><text x="66" y="123" font-size="17" class="soft" text-anchor="start" font-weight="400" >Press this panel and ask me something. I search the public pages first, then</text></g>
+<g class="up" style="animation-delay:1s"><text x="66" y="150" font-size="17" class="soft" text-anchor="start" font-weight="400" >reply with my sources.</text></g>
+<rect x="66" y="165" width="11" height="20" fill="#E4572E" class="blink"/>
+</svg>

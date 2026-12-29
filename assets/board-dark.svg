@@ -67,7 +67,7 @@
 <path d="M147 351v6M147 447v6" stroke="#B4C2D6" stroke-width="6"/>
 <g class="up" style="animation-delay:2.5s"><rect x="48" y="358" width="118" height="88" rx="5" fill="#071326" stroke="#2B4F80" stroke-width="2"/><circle cx="61" cy="371" r="4" fill="#7DE3FF" class="blink" style="animation-delay:0s"/>
 <text x="107.0" y="402" font-size="17" class="ink" text-anchor="middle" font-weight="700" >TypeScript</text>
-<text x="107.0" y="425" font-size="13" class="soft" text-anchor="middle" font-weight="400" >React, Next.js</text>
+<text x="107.0" y="425" font-size="13" class="soft" text-anchor="middle" font-weight="400" >React, Node.js</text>
 </g>
 <path d="M241 328L241 358" class="cu" stroke-width="4"/><path d="M241 328L241 358" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.15s;animation-duration:0.2s"/>
 <path d="M201 351v6M201 447v6" stroke="#B4C2D6" stroke-width="6"/>
@@ -95,8 +95,8 @@
 <path d="M570 351v6M570 447v6" stroke="#B4C2D6" stroke-width="6"/>
 <g class="up" style="animation-delay:2.2s"><rect x="316" y="358" width="268" height="88" rx="5" fill="#071326" stroke="#2B4F80" stroke-width="2"/><circle cx="329" cy="371" r="4" fill="#7DE3FF" class="blink" style="animation-delay:0.74s"/>
 <text x="450.0" y="392" font-size="26" class="gold" text-anchor="middle" font-weight="700" >AWS</text>
-<text x="450.0" y="415" font-size="16" class="ink" text-anchor="middle" font-weight="400" >Fargate  EC2  RDS  S3</text>
-<text x="450.0" y="435" font-size="16" class="ink" text-anchor="middle" font-weight="400" >CloudFront  Lambda  CDK</text>
+<text x="450.0" y="415" font-size="16" class="ink" text-anchor="middle" font-weight="400" >Lambda  ECS  RDS  SQS</text>
+<text x="450.0" y="435" font-size="16" class="ink" text-anchor="middle" font-weight="400" >Terraform  CDK  Docker</text>
 </g>
 <path d="M659 328L659 358" class="cu" stroke-width="4"/><path d="M659 328L659 358" class="on" pathLength="1" stroke-width="4" style="animation-delay:2.15s;animation-duration:0.2s"/>
 <path d="M619 351v6M619 447v6" stroke="#B4C2D6" stroke-width="6"/>

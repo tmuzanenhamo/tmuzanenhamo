@@ -6,7 +6,7 @@
 GitHub shows SVGs as plain images: no scripts, no web fonts, no outside files.
 Each drawing is therefore complete in itself, and finished when motion is off.
 """
-import datetime, json, pathlib, re, sys, urllib.request
+import datetime, html, json, pathlib, re, sys, textwrap, urllib.request
 
 USER = 'tmuzanenhamo'
 OUT = pathlib.Path(__file__).resolve().parent.parent / 'assets'
@@ -106,7 +106,7 @@ def board(c):
     out.append(text(60, 302, 'Electrical engineer turned software and cloud engineer', 20, 'ink'))
 
     # Chips. Each feeds one output.
-    chips = [(48, 118, 'TypeScript', 'React, Next.js'), (182, 118, 'PostgreSQL', 'Redis'),
+    chips = [(48, 118, 'TypeScript', 'React, Node.js'), (182, 118, 'PostgreSQL', 'Redis'),
              (316, 268, 'AWS', ''), (600, 118, 'Python', 'Django, AI'), (734, 118, 'PHP', 'Laravel')]
     top, high = 358, 88
     for i, (x, w, name, sub) in enumerate(chips):
@@ -121,8 +121,8 @@ def board(c):
                    f'<circle cx="{x + 13}" cy="{top + 13}" r="4" fill="{c["led"]}" class="blink" style="animation-delay:{i * .37:g}s"/>')
         if name == 'AWS':
             out.append(text(mid, 392, 'AWS', 26, 'gold', 'middle', 700))
-            out.append(text(mid, 415, 'Fargate  EC2  RDS  S3', 16, 'ink', 'middle'))
-            out.append(text(mid, 435, 'CloudFront  Lambda  CDK', 16, 'ink', 'middle'))
+            out.append(text(mid, 415, 'Lambda  ECS  RDS  SQS', 16, 'ink', 'middle'))
+            out.append(text(mid, 435, 'Terraform  CDK  Docker', 16, 'ink', 'middle'))
         else:
             out.append(text(mid, 402, name, 17, 'ink', 'middle', 700))
             out.append(text(mid, 425, sub, 13, 'soft', 'middle'))
@@ -174,30 +174,55 @@ def scope(c, act):
     return page(900, 312, c, f'An oscilloscope trace of weekly GitHub activity: {total:,} contributions in the last 12 months.', '\n'.join(out), css)
 
 
-def cloud(c):
-    """Tendao on AWS, from its CDK stacks. Services only: no names, sizes or addresses."""
-    out = [text(40, 46, 'How I run Tendao on AWS', 22, 'ink', weight=700),
-           text(860, 46, 'Cape Town, built with CDK', 16, 'soft', 'end')]
-    out.append(f'<rect x="222" y="72" width="638" height="312" rx="12" fill="none" stroke="{c["edge"]}" stroke-width="2" stroke-dasharray="8 7"/>')
+def agent(c):
+    """An agent that looks things up before it answers."""
+    out = [text(40, 46, 'How my AI agents answer', 22, 'ink', weight=700),
+           text(860, 46, 'agentic RAG', 16, 'soft', 'end'),
+           f'<rect x="226" y="290" width="218" height="178" rx="12" fill="none" stroke="{c["edge"]}" stroke-width="2" stroke-dasharray="8 7"/>']
 
-    def box(x, y, w, name, sub, at):
-        return (f'<g class="up" style="animation-delay:{at}s"><rect x="{x}" y="{y}" width="{w}" height="70" rx="7" fill="{c["chip"]}" stroke="{c["chipedge"]}" stroke-width="2"/>'
-                + text(x + w / 2, y + 31, name, 18, 'gold', 'middle', 700) + text(x + w / 2, y + 54, sub, 14, 'ink', 'middle') + '</g>')
+    def box(x, y, w, name, sub, at, big=False):
+        return (f'<g class="up" style="animation-delay:{at}s"><rect x="{x}" y="{y}" width="{w}" height="70" rx="7" fill="{c["chip"]}" '
+                f'stroke="{c["lit"] if big else c["chipedge"]}" stroke-width="{3 if big else 2}"/>'
+                + text(x + w / 2, y + 31, name, 22 if big else 18, 'gold', 'middle', 700) + text(x + w / 2, y + 54, sub, 14, 'ink', 'middle') + '</g>')
 
-    lines = [([(180, 127), (250, 127)], .5, 0), ([(430, 115), (660, 115)], 1.1, .4),
-             ([(180, 231), (250, 231)], .5, .3), ([(430, 231), (455, 231)], 1.1, .8),
-             ([(545, 196), (545, 157), (533, 145), (430, 145)], 1.6, 1.2), ([(750, 162), (750, 196)], 1.8, 1),
-             ([(180, 335), (250, 335)], .5, .6), ([(430, 335), (660, 335)], 1.4, 1)]
-    for pts, at, p in lines:
-        out.append(track(pts, at, .5, 3.5, pulse=(p, 3.4)))
-    out += [box(40, 92, 140, 'Schools', 'phones, laptops', .1), box(40, 196, 140, 'git push', 'GitHub Actions', .1), box(40, 300, 140, 'Files', 'signed links', .1),
-            box(250, 92, 180, 'EC2 Graviton', 'app in Docker', .9), box(660, 92, 180, 'RDS', 'PostgreSQL, private', 1.5),
-            box(250, 196, 180, 'IAM, OIDC', 'no keys in GitHub', .9), box(455, 196, 180, 'ECR, SSM', 'image, then deploy', 1.4), box(660, 196, 180, 'CloudWatch', 'alarms, cost alerts', 2),
-            box(250, 300, 180, 'CloudFront', 'checks each link', .9), box(660, 300, 180, 'S3', 'documents', 1.8)]
-    out.append(text(545, 104, 'each school kept apart', 14, 'soft', 'middle'))
-    label = ('Tendao on AWS: schools reach an EC2 Graviton server running Docker, backed by a private RDS PostgreSQL database. '
-             'Files are served by CloudFront from S3 with signed links. GitHub Actions deploys through OIDC, ECR and SSM. CloudWatch watches it.')
-    return page(900, 408, c, label, '\n'.join(out))
+    # In the order an answer is made, so the pulses read as one trip.
+    lines = [([(180, 119), (300, 119)], .4, 0), ([(180, 223), (318, 223), (330, 211), (330, 154)], .6, .2),
+             ([(700, 223), (542, 223), (530, 211), (530, 154)], .6, .2), ([(400, 154), (400, 188)], 1.1, .5),
+             ([(400, 258), (400, 274), (115, 274), (115, 300)], 1.4, .8), ([(190, 335), (240, 335)], 2, 1.3),
+             ([(115, 370), (115, 419), (240, 419)], 2, 1.3), ([(430, 335), (480, 335)], 2.4, 1.8),
+             ([(430, 405), (565, 405), (565, 370)], 2.4, 1.8), ([(565, 300), (565, 274), (460, 274), (460, 258)], 2.9, 2.3),
+             ([(460, 188), (460, 154)], 3.3, 2.7), ([(560, 119), (700, 119)], 3.6, 3.1), ([(700, 440), (444, 440)], 1.6, .4)]
+    for pts, at, wait in lines:
+        out.append(track(pts, at, .4, 3.5, pulse=(round(4 - at + wait, 2), 5)))
+    out += [box(40, 84, 140, 'Question', 'in plain words', .1), box(300, 84, 260, 'AGENT', 'plans, looks up, replies', .7, True),
+            box(700, 84, 160, 'Answer', 'with its sources', 3.9), box(40, 188, 140, 'Memory', 'what was said', .3),
+            box(350, 188, 160, 'Search tool', 'used when needed', 1.3), box(700, 188, 160, 'Budget', 'a cap on each call', .3),
+            box(40, 300, 150, 'Access', 'who may see what', 1.8), box(240, 300, 190, 'By meaning', 'embeddings', 2.3),
+            box(240, 384, 190, 'By words', 'full-text search', 2.3), box(480, 300, 170, 'Merge', 'one ranking', 2.7),
+            box(700, 384, 160, 'Documents', 'read and split up', 1.2)]
+    label = ('How my AI agents answer. An agent takes a question, with memory and a spending cap, and calls a search tool. '
+             'Access is checked first, then documents are searched by meaning and by words, merged into one ranking and returned. '
+             'The agent answers with its sources.')
+    return page(900, 490, c, label, '\n'.join(out))
+
+
+def asked(c, last):
+    """The question panel. Its words may be a stranger's, so they are escaped."""
+    def lines(words, most):
+        got = textwrap.wrap(' '.join(words.split()), 76) or ['']
+        return got if len(got) <= most else got[:most - 1] + [got[most - 1][:73].rstrip() + '...']
+
+    out, y, n = [text(40, 44, 'ASK MY AGENT', 20, 'gold', weight=700), text(860, 44, 'press to ask your own', 16, 'soft', 'end')], 86, 0
+    for mark, words, most, fill in (('>', last['question'], 2, 'ink'), ('', last['answer'], 5, 'soft')):
+        for i, line in enumerate(lines(words, most)):
+            out.append(f'<g class="up" style="animation-delay:{.3 + n * .35:g}s">'
+                       + (text(40, y, '&gt;', 17, 'gold', weight=700) if mark and not i else '')
+                       + text(66, y, html.escape(line), 17, fill) + '</g>')
+            y, n = y + 27, n + 1
+        y += 10
+    out.append(f'<rect x="66" y="{y - 22}" width="11" height="20" fill="{c["led"]}" class="blink"/>')
+    label = html.escape(f"Ask my agent. Latest question: {last['question']} Answer: {last['answer']}", quote=True)
+    return page(900, y + 22, c, label, '\n'.join(out))
 
 
 def fetch():
@@ -224,8 +249,10 @@ if __name__ == '__main__':
     if '--keep' not in sys.argv:
         kept.write_text(json.dumps(fetch()) + '\n')
     act = json.loads(kept.read_text())
+    last = json.loads((OUT / 'asked.json').read_text())
     for name, colours in THEMES.items():
         (OUT / f'board-{name}.svg').write_text(board(colours))
         (OUT / f'scope-{name}.svg').write_text(scope(colours, act))
-        (OUT / f'cloud-{name}.svg').write_text(cloud(colours))
+        (OUT / f'agent-{name}.svg').write_text(agent(colours))
+        (OUT / f'asked-{name}.svg').write_text(asked(colours, last))
     print(act['total'], 'contributions;', len(act['weeks']), 'weeks')
